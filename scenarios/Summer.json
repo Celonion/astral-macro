@@ -1,0 +1,515 @@
+{
+ "version": 1,
+ "place_url": "https://www.roblox.com/games/8304191830/Anime-Adventures",
+ "load_wait": 20,
+ "pre_macro": "route_lobby",
+ "post_macro": "",
+ "upgrade_key": "R",
+ "start_wait": 8,
+ "run_timeout": 1800,
+ "run_seconds": 300,
+ "threshold": 0.85,
+ "place_timeout": 120,
+ "start_click": {
+  "template": "vote-yes",
+  "popup": "vote-start",
+  "threshold": 0.72,
+  "timeout": 90,
+  "popup_dx": -46,
+  "popup_dy": 21,
+  "start_timeout": 120,
+  "after_vote_wait": 3
+ },
+ "end_templates": [
+  "victory-title",
+  "death-title",
+  "victory",
+  "defeat"
+ ],
+ "after_templates": [
+  "reward-continue",
+  "leaderboard-close"
+ ],
+ "event_clicks": [
+  "next-label"
+ ],
+ "item_screens": [
+  "shop-title",
+  "chests-title",
+  "shrine-title"
+ ],
+ "item_priority": [
+  "CelestialBlade",
+  "AureusMaul",
+  "ArchmageHat",
+  "MagicTome",
+  "Stormbringer",
+  "Headsplitter",
+  "Scimitar",
+  "ReaperScythe",
+  "SolarCleaver",
+  "MaskOfRiches",
+  "GoldenMushroom",
+  "MageCoat",
+  "SpeedyBoots",
+  "NinjaBelt",
+  "NimbleCloak",
+  "Sword",
+  "Dagger",
+  "Axe",
+  "GoldenBranch",
+  "Sylvanthorn",
+  "ElfBow",
+  "Longbow",
+  "Bow",
+  "GlacialAxe",
+  "IceDagger",
+  "PhilosopherStone",
+  "ShimmeringMoonFragment",
+  "GenieLamp",
+  "GoldenFishhook",
+  "Fishhook"
+ ],
+ "captcha": {
+  "detect": "",
+  "region": null,
+  "confirm": [
+   302,
+   381
+  ],
+  "after_lobby": true,
+  "input": [
+   400,
+   330
+  ]
+ },
+ "camera": {
+  "enabled": true,
+  "zoom_in": 25,
+  "zoom_out": 25,
+  "zoom_in_delay": 0.05,
+  "zoom_out_delay": 0.075,
+  "pitch_steps": 30,
+  "pitch_dy": 10,
+  "drag_delay": 0.012,
+  "reapply_after_route": true
+ },
+ "reset_before_route": true,
+ "route_macro": "",
+ "spawn_wait": 4,
+ "mouse": {
+  "move_ms": 140,
+  "hover_ms": 60
+ },
+ "reset_macro": "ResetToSpawn",
+ "map_scan_timeout": 45,
+ "map_min_inliers": 25,
+ "map_margin": 1.4,
+ "steps": [
+  {
+   "label": "ely place",
+   "action": "place_circle",
+   "id": "p1",
+   "slot": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely place",
+   "action": "place_circle",
+   "id": "p2",
+   "slot": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p3",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p4",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p5",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "bulma place",
+   "action": "place_circle",
+   "id": "p6",
+   "slot": 2,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p3",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p4",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p5",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "bulma",
+   "action": "upgrade_ref",
+   "ref": "p6",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": 2,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": 2,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely upg",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": 3,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely upg",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": 3,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely max",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely max",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  }
+ ],
+ "maps": [
+  {
+   "key": "AdventureTown",
+   "label": "Adventure Town",
+   "ref": "Summer/AdventureTown",
+   "route_macro": "route_adventuretownpathing2"
+  },
+  {
+   "key": "AlienSpaceship",
+   "label": "Alien Spaceship",
+   "ref": "Summer/AlienSpaceship",
+   "route_macro": ""
+  },
+  {
+   "key": "AlienSpaceshipSummer",
+   "label": "Alien Spaceship Summer",
+   "ref": "Summer/AlienSpaceshipSummer",
+   "route_macro": "route_alienspaceshippathingsummer"
+  },
+  {
+   "key": "AntKingdom",
+   "label": "Ant Kingdom",
+   "ref": "Summer/AntKingdom",
+   "route_macro": ""
+  },
+  {
+   "key": "AssassinPark",
+   "label": "Assassin Park",
+   "ref": "Summer/AssassinPark",
+   "route_macro": ""
+  },
+  {
+   "key": "CursedFestival",
+   "label": "Cursed Festival",
+   "ref": "Summer/CursedFestival",
+   "route_macro": ""
+  },
+  {
+   "key": "DungeonThrone",
+   "label": "Dungeon Throne",
+   "ref": "Summer/DungeonThrone",
+   "route_macro": ""
+  },
+  {
+   "key": "FabledKingdom",
+   "label": "Fabled Kingdom",
+   "ref": "Summer/FabledKingdom",
+   "route_macro": ""
+  },
+  {
+   "key": "FiendCity",
+   "label": "Fiend City",
+   "ref": "Summer/FiendCity",
+   "route_macro": ""
+  },
+  {
+   "key": "FutureCity",
+   "label": "Future City",
+   "ref": "Summer/FutureCity",
+   "route_macro": ""
+  },
+  {
+   "key": "HauntedAcademy",
+   "label": "Haunted Academy",
+   "ref": "Summer/HauntedAcademy",
+   "route_macro": ""
+  },
+  {
+   "key": "HauntedMansion",
+   "label": "Haunted Mansion",
+   "ref": "Summer/HauntedMansion",
+   "route_macro": ""
+  },
+  {
+   "key": "HauntedMansionSummer",
+   "label": "Haunted Mansion Summer",
+   "ref": "Summer/HauntedMansionSummer",
+   "route_macro": "route_hauntedmansionsummer2"
+  },
+  {
+   "key": "HellishCity",
+   "label": "Hellish City",
+   "ref": "Summer/HellishCity",
+   "route_macro": ""
+  },
+  {
+   "key": "MagicHills",
+   "label": "Magic Hills",
+   "ref": "Summer/MagicHills",
+   "route_macro": ""
+  },
+  {
+   "key": "MagicTown",
+   "label": "Magic Town",
+   "ref": "Summer/MagicTown",
+   "route_macro": ""
+  },
+  {
+   "key": "MountainTemple",
+   "label": "Mountain Temple",
+   "ref": "Summer/MountainTemple",
+   "route_macro": ""
+  },
+  {
+   "key": "NavyBay",
+   "label": "Navy Bay",
+   "ref": "Summer/NavyBay",
+   "route_macro": ""
+  },
+  {
+   "key": "NightmareTrain",
+   "label": "Nightmare Train",
+   "ref": "Summer/NightmareTrain",
+   "route_macro": ""
+  },
+  {
+   "key": "OtherworldlyPlane",
+   "label": "Otherworldly Plane",
+   "ref": "Summer/OtherworldlyPlane",
+   "route_macro": "route_otherworldlyplanepathing"
+  },
+  {
+   "key": "PlanetGreenie",
+   "label": "Planet Greenie",
+   "ref": "Summer/PlanetGreenie",
+   "route_macro": ""
+  },
+  {
+   "key": "PuppetIsland",
+   "label": "Puppet Island",
+   "ref": "Summer/PuppetIsland",
+   "route_macro": ""
+  },
+  {
+   "key": "RainVillage",
+   "label": "Rain Village",
+   "ref": "Summer/RainVillage",
+   "route_macro": ""
+  },
+  {
+   "key": "RainVillageSummer",
+   "label": "Rain Village Summer",
+   "ref": "Summer/RainVillageSummer",
+   "route_macro": "route_rainvillagesummer"
+  },
+  {
+   "key": "RuinedCity",
+   "label": "Ruined City",
+   "ref": "Summer/RuinedCity",
+   "route_macro": ""
+  },
+  {
+   "key": "RuinedCitySummer",
+   "label": "Ruined City Summer",
+   "ref": "Summer/RuinedCitySummer",
+   "route_macro": "route_ruinedcitypathingsummer"
+  },
+  {
+   "key": "SacredPlanet",
+   "label": "Sacred Planet",
+   "ref": "Summer/SacredPlanet",
+   "route_macro": "",
+   "circle": {
+    "r": 291,
+    "x": 387,
+    "y": 291
+   }
+  },
+  {
+   "key": "SandVillage",
+   "label": "Sand Village",
+   "ref": "Summer/SandVillage",
+   "route_macro": ""
+  },
+  {
+   "key": "SandVillageSummer",
+   "label": "Sand Village Summer",
+   "ref": "Summer/SandVillageSummer",
+   "route_macro": "route_sandvillagesummer2"
+  },
+  {
+   "key": "ShibuyaDistrict",
+   "label": "Shibuya District",
+   "ref": "Summer/ShibuyaDistrict",
+   "route_macro": ""
+  },
+  {
+   "key": "SkyAircraft",
+   "label": "Sky Aircraft",
+   "ref": "Summer/SkyAircraft",
+   "route_macro": "route_skyaircraftpathing"
+  },
+  {
+   "key": "SkyIsland",
+   "label": "Sky Island",
+   "ref": "Summer/SkyIsland",
+   "route_macro": "route_capyrecordingskyislandmap"
+  },
+  {
+   "key": "SnowyKingdom",
+   "label": "Snowy Kingdom",
+   "ref": "Summer/SnowyKingdom",
+   "route_macro": ""
+  },
+  {
+   "key": "SnowyTown",
+   "label": "Snowy Town",
+   "ref": "Summer/SnowyTown",
+   "route_macro": "route_summereventpathing"
+  },
+  {
+   "key": "SpaceCenter",
+   "label": "Space Center",
+   "ref": "Summer/SpaceCenter",
+   "route_macro": "",
+   "circle": {
+    "r": 295,
+    "x": 397,
+    "y": 295
+   }
+  },
+  {
+   "key": "SpiritTown",
+   "label": "Spirit Town",
+   "ref": "Summer/SpiritTown",
+   "route_macro": ""
+  },
+  {
+   "key": "SpiritWorld",
+   "label": "Spirit World",
+   "ref": "Summer/SpiritWorld",
+   "route_macro": ""
+  },
+  {
+   "key": "StormHideout",
+   "label": "Storm Hideout",
+   "ref": "Summer/StormHideout",
+   "route_macro": ""
+  },
+  {
+   "key": "StrangeTown",
+   "label": "Strange Town",
+   "ref": "Summer/StrangeTown",
+   "route_macro": ""
+  },
+  {
+   "key": "VirtualDungeon",
+   "label": "Virtual Dungeon",
+   "ref": "Summer/VirtualDungeon",
+   "route_macro": ""
+  },
+  {
+   "key": "WalledCity",
+   "label": "Walled City",
+   "ref": "Summer/WalledCity",
+   "route_macro": ""
+  },
+  {
+   "key": "WalledCitySummer",
+   "label": "Walled City Summer",
+   "ref": "Summer/WalledCitySummer",
+   "route_macro": "route_walledcitypathingsummer"
+  }
+ ],
+ "circle": {
+  "r": 284,
+  "x": 393,
+  "y": 284
+ },
+ "place_debug": true,
+ "join_on_start": true,
+ "rejoin_each_round": true,
+ "slot_keys": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "upgrade_method": "key",
+ "circle_grow": 1.6,
+ "circle_max_grow": 4
+}

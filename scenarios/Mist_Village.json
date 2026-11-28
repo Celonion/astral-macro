@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "place_url": "https://www.roblox.com/games/8304191830/Anime-Adventures",
+ "load_wait": 20.0,
+ "pre_macro": "mist_to_stages",
+ "post_macro": "",
+ "upgrade_key": "R",
+ "start_wait": 8,
+ "run_timeout": 1800.0,
+ "run_seconds": 300.0,
+ "threshold": 0.85,
+ "end_templates": [
+  "victory-title",
+  "death-title",
+  "victory",
+  "defeat"
+ ],
+ "after_templates": [
+  "reward-continue",
+  "leaderboard-close"
+ ],
+ "captcha": {
+  "detect": "",
+  "region": null,
+  "confirm": [
+   302,
+   381
+  ],
+  "after_lobby": true,
+  "input": [
+   407,
+   337
+  ]
+ },
+ "place_timeout": 120,
+ "start_click": {
+  "template": "vote-yes",
+  "popup": "vote-start",
+  "threshold": 0.72,
+  "timeout": 90,
+  "popup_dx": -46,
+  "popup_dy": 21,
+  "start_timeout": 120,
+  "after_vote_wait": 3
+ },
+ "circle": {
+  "r": 284,
+  "x": 393,
+  "y": 284
+ },
+ "event_clicks": [
+  "next-label"
+ ],
+ "item_priority": [
+  "CelestialBlade",
+  "AureusMaul",
+  "ArchmageHat",
+  "MagicTome",
+  "Stormbringer",
+  "Headsplitter",
+  "Scimitar",
+  "ReaperScythe",
+  "SolarCleaver",
+  "MaskOfRiches",
+  "GoldenMushroom",
+  "MageCoat",
+  "SpeedyBoots",
+  "NinjaBelt",
+  "NimbleCloak",
+  "Sword",
+  "Dagger",
+  "Axe",
+  "GoldenBranch",
+  "Sylvanthorn",
+  "ElfBow",
+  "Longbow",
+  "Bow",
+  "GlacialAxe",
+  "IceDagger",
+  "PhilosopherStone",
+  "ShimmeringMoonFragment",
+  "GenieLamp",
+  "GoldenFishhook",
+  "Fishhook"
+ ],
+ "item_screens": [
+  "shop-title",
+  "chests-title",
+  "shrine-title"
+ ],
+ "route_macro": "",
+ "camera": {
+  "enabled": true,
+  "zoom_in": 25,
+  "zoom_out": 25,
+  "zoom_in_delay": 0.05,
+  "zoom_out_delay": 0.075,
+  "pitch_steps": 30,
+  "pitch_dy": 10,
+  "drag_delay": 0.012,
+  "reapply_after_route": true
+ },
+ "reset_before_route": false,
+ "spawn_wait": 4.0,
+ "reset_macro": "ResetToSpawn",
+ "maps": [
+  {
+   "key": "MistVillageDay",
+   "label": "Mist Village (день)",
+   "ref": "",
+   "route_macro": "route_mist_day",
+   "units": []
+  },
+  {
+   "key": "MistVillageNight",
+   "label": "Mist Village (ночь)",
+   "ref": "",
+   "route_macro": "route_mist_day",
+   "units": []
+  }
+ ],
+ "map_scan_timeout": 45,
+ "map_min_inliers": 25,
+ "map_margin": 1.4,
+ "mouse": {
+  "move_ms": 140,
+  "hover_ms": 60
+ },
+ "steps": [
+  {
+   "label": "ely place",
+   "action": "place_circle",
+   "id": "p1",
+   "slot": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely place",
+   "action": "place_circle",
+   "id": "p2",
+   "slot": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p3",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p4",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "ceo place",
+   "action": "place_circle",
+   "id": "p5",
+   "slot": 3,
+   "wait": 0
+  },
+  {
+   "label": "bulma place",
+   "action": "place_circle",
+   "id": "p6",
+   "slot": 2,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p3",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p4",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ceo",
+   "action": "upgrade_ref",
+   "ref": "p5",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "bulma",
+   "action": "upgrade_ref",
+   "ref": "p6",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": 2,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": 2,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely upg",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": 3,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely upg",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": 3,
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely max",
+   "action": "upgrade_ref",
+   "ref": "p1",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  },
+  {
+   "label": "ely max",
+   "action": "upgrade_ref",
+   "ref": "p2",
+   "level": "MAX",
+   "upgrades": 1,
+   "wait": 0
+  }
+ ],
+ "place_debug": true,
+ "join_on_start": true,
+ "play_night": false,
+ "modes": [
+  {
+   "key": "day",
+   "label": "День",
+   "select_click": [
+    335,
+    328
+   ],
+   "map": "MistVillageDay"
+  },
+  {
+   "key": "night",
+   "label": "Ночь",
+   "select_click": [
+    464,
+    328
+   ],
+   "map": "MistVillageNight",
+   "active_template": "mist-night-active"
+  }
+ ],
+ "after_select_macro": "mist_after_select",
+ "rejoin_each_round": true,
+ "slot_keys": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "upgrade_method": "key",
+ "circle_grow": 1.6,
+ "circle_max_grow": 4
+}
