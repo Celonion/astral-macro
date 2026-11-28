@@ -6,7 +6,7 @@
 
 <p align="center">
   Бесплатный, удобный и красивый макрос для Anime Adventures (Roblox).<br>
-  <b>Beta</b> · Windows 10/11 · <a href="https://github.com/Wh1te/astral-macro/releases/latest">Скачать установщик</a>
+  <b>Beta</b> · Windows 10/11 · <a href="https://github.com/Celonion/astral-macro/releases/latest">Скачать установщик</a>
 </p>
 
 ---
@@ -24,7 +24,7 @@
 
 ## Установка
 
-1. Скачай `AstralMacro-Setup.exe` из[[ [Releases](https://github.com/Wh1te/astral-macro/releases)[]()]].
+1. Скачай `AstralMacro-Setup.exe` из[[ [Releases](https://github.com/Celonion/astral-macro/releases/latest)[]()]].
 2. Запусти и нажми **Установить**. Нужен интернет (Python, opencv, numpy, OCR капчи) — около 5 минут.
 3. Запусти **Astral Macro** ярлыком с рабочего стола.
 
