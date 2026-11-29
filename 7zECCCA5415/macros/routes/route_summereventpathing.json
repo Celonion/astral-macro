@@ -1,0 +1,40 @@
+{
+ "version": 2,
+ "window": "Roblox",
+ "size": [
+  800,
+  600
+ ],
+ "events": [
+  {
+   "type": "key",
+   "vk": 87,
+   "name": "W",
+   "action": "down",
+   "t": 0.526
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 3.574
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 4.79,
+   "hold": 1.216
+  },
+  {
+   "type": "key",
+   "vk": 87,
+   "name": "W",
+   "action": "up",
+   "t": 4.868,
+   "hold": 4.342
+  }
+ ]
+}

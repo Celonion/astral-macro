@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "mode": "lite",
+ "topmost": false,
+ "lite": {
+  "mode": "summer",
+  "runs": "1",
+  "night": false,
+  "join": true,
+  "link": "https://www.roblox.com/games/8304191830/Anime-Adventures",
+  "upgrade_key": "R",
+  "reconnect": true
+ },
+ "discord": true,
+ "auto_update": true,
+ "custom_modes": []
+}
