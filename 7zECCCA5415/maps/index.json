@@ -1,0 +1,212 @@
+{
+ "Summer/AdventureTown": {
+  "file": "Summer__AdventureTown.png",
+  "name": "AdventureTown",
+  "group": "Summer"
+ },
+ "Summer/AlienSpaceship": {
+  "file": "Summer__AlienSpaceship.png",
+  "name": "AlienSpaceship",
+  "group": "Summer"
+ },
+ "Summer/AlienSpaceshipSummer": {
+  "file": "Summer__AlienSpaceshipSummer.png",
+  "name": "AlienSpaceshipSummer",
+  "group": "Summer"
+ },
+ "Summer/AntKingdom": {
+  "file": "Summer__AntKingdom.png",
+  "name": "AntKingdom",
+  "group": "Summer"
+ },
+ "Summer/AssassinPark": {
+  "file": "Summer__AssassinPark.png",
+  "name": "AssassinPark",
+  "group": "Summer"
+ },
+ "Summer/CursedFestival": {
+  "file": "Summer__CursedFestival.png",
+  "name": "CursedFestival",
+  "group": "Summer"
+ },
+ "Summer/DungeonThrone": {
+  "file": "Summer__DungeonThrone.png",
+  "name": "DungeonThrone",
+  "group": "Summer"
+ },
+ "Summer/FabledKingdom": {
+  "file": "Summer__FabledKingdom.png",
+  "name": "FabledKingdom",
+  "group": "Summer"
+ },
+ "Summer/FiendCity": {
+  "file": "Summer__FiendCity.png",
+  "name": "FiendCity",
+  "group": "Summer"
+ },
+ "Summer/FutureCity": {
+  "file": "Summer__FutureCity.png",
+  "name": "FutureCity",
+  "group": "Summer"
+ },
+ "Summer/HauntedAcademy": {
+  "file": "Summer__HauntedAcademy.png",
+  "name": "HauntedAcademy",
+  "group": "Summer"
+ },
+ "Summer/HauntedMansion": {
+  "file": "Summer__HauntedMansion.png",
+  "name": "HauntedMansion",
+  "group": "Summer"
+ },
+ "Summer/HauntedMansionSummer": {
+  "file": "Summer__HauntedMansionSummer.png",
+  "name": "HauntedMansionSummer",
+  "group": "Summer"
+ },
+ "Summer/HellishCity": {
+  "file": "Summer__HellishCity.png",
+  "name": "HellishCity",
+  "group": "Summer"
+ },
+ "Summer/MagicHills": {
+  "file": "Summer__MagicHills.png",
+  "name": "MagicHills",
+  "group": "Summer"
+ },
+ "Summer/MagicTown": {
+  "file": "Summer__MagicTown.png",
+  "name": "MagicTown",
+  "group": "Summer"
+ },
+ "Summer/MountainTemple": {
+  "file": "Summer__MountainTemple.png",
+  "name": "MountainTemple",
+  "group": "Summer"
+ },
+ "Summer/NavyBay": {
+  "file": "Summer__NavyBay.png",
+  "name": "NavyBay",
+  "group": "Summer"
+ },
+ "Summer/NightmareTrain": {
+  "file": "Summer__NightmareTrain.png",
+  "name": "NightmareTrain",
+  "group": "Summer"
+ },
+ "Summer/OtherworldlyPlane": {
+  "file": "Summer__OtherworldlyPlane.png",
+  "name": "OtherworldlyPlane",
+  "group": "Summer"
+ },
+ "Summer/PlanetGreenie": {
+  "file": "Summer__PlanetGreenie.png",
+  "name": "PlanetGreenie",
+  "group": "Summer"
+ },
+ "Summer/PuppetIsland": {
+  "file": "Summer__PuppetIsland.png",
+  "name": "PuppetIsland",
+  "group": "Summer"
+ },
+ "Summer/RainVillage": {
+  "file": "Summer__RainVillage.png",
+  "name": "RainVillage",
+  "group": "Summer"
+ },
+ "Summer/RainVillageSummer": {
+  "file": "Summer__RainVillageSummer.png",
+  "name": "RainVillageSummer",
+  "group": "Summer"
+ },
+ "Summer/RuinedCity": {
+  "file": "Summer__RuinedCity.png",
+  "name": "RuinedCity",
+  "group": "Summer"
+ },
+ "Summer/RuinedCitySummer": {
+  "file": "Summer__RuinedCitySummer.png",
+  "name": "RuinedCitySummer",
+  "group": "Summer"
+ },
+ "Summer/SacredPlanet": {
+  "file": "Summer__SacredPlanet.png",
+  "name": "SacredPlanet",
+  "group": "Summer"
+ },
+ "Summer/SandVillage": {
+  "file": "Summer__SandVillage.png",
+  "name": "SandVillage",
+  "group": "Summer"
+ },
+ "Summer/SandVillageSummer": {
+  "file": "Summer__SandVillageSummer.png",
+  "name": "SandVillageSummer",
+  "group": "Summer"
+ },
+ "Summer/ShibuyaDistrict": {
+  "file": "Summer__ShibuyaDistrict.png",
+  "name": "ShibuyaDistrict",
+  "group": "Summer"
+ },
+ "Summer/SkyAircraft": {
+  "file": "Summer__SkyAircraft.png",
+  "name": "SkyAircraft",
+  "group": "Summer"
+ },
+ "Summer/SkyIsland": {
+  "file": "Summer__SkyIsland.png",
+  "name": "SkyIsland",
+  "group": "Summer"
+ },
+ "Summer/SnowyKingdom": {
+  "file": "Summer__SnowyKingdom.png",
+  "name": "SnowyKingdom",
+  "group": "Summer"
+ },
+ "Summer/SnowyTown": {
+  "file": "Summer__SnowyTown.png",
+  "name": "SnowyTown",
+  "group": "Summer"
+ },
+ "Summer/SpaceCenter": {
+  "file": "Summer__SpaceCenter.png",
+  "name": "SpaceCenter",
+  "group": "Summer"
+ },
+ "Summer/SpiritTown": {
+  "file": "Summer__SpiritTown.png",
+  "name": "SpiritTown",
+  "group": "Summer"
+ },
+ "Summer/SpiritWorld": {
+  "file": "Summer__SpiritWorld.png",
+  "name": "SpiritWorld",
+  "group": "Summer"
+ },
+ "Summer/StormHideout": {
+  "file": "Summer__StormHideout.png",
+  "name": "StormHideout",
+  "group": "Summer"
+ },
+ "Summer/StrangeTown": {
+  "file": "Summer__StrangeTown.png",
+  "name": "StrangeTown",
+  "group": "Summer"
+ },
+ "Summer/VirtualDungeon": {
+  "file": "Summer__VirtualDungeon.png",
+  "name": "VirtualDungeon",
+  "group": "Summer"
+ },
+ "Summer/WalledCity": {
+  "file": "Summer__WalledCity.png",
+  "name": "WalledCity",
+  "group": "Summer"
+ },
+ "Summer/WalledCitySummer": {
+  "file": "Summer__WalledCitySummer.png",
+  "name": "WalledCitySummer",
+  "group": "Summer"
+ }
+}

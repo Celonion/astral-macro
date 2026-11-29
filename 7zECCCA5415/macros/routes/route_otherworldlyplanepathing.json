@@ -1,0 +1,115 @@
+{
+ "version": 2,
+ "window": "Roblox",
+ "size": [
+  800,
+  600
+ ],
+ "events": [
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 0.716
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 2.865,
+   "hold": 2.149
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 3.154
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 6.145,
+   "hold": 2.991
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 6.571
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 10.679,
+   "hold": 4.108
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 10.949
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 11.633,
+   "hold": 0.684
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 11.943
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 12.313,
+   "hold": 0.37
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 12.649
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 13.374,
+   "hold": 0.725
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 13.665
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 17.373,
+   "hold": 3.708
+  }
+ ]
+}

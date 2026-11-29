@@ -1,0 +1,73 @@
+{
+ "version": 2,
+ "window": "Roblox",
+ "size": [
+  800,
+  600
+ ],
+ "events": [
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.1075,
+   "y": 0.50333,
+   "t": 7.497,
+   "hold": 0.115
+  },
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.5,
+   "y": 0.55167,
+   "t": 9.347,
+   "hold": 0.117
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "down",
+   "t": 12.161
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "up",
+   "t": 17.833,
+   "hold": 5.672
+  },
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.41375,
+   "y": 0.55167,
+   "t": 22.323,
+   "hold": 0.145
+  },
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.4875,
+   "y": 0.71,
+   "t": 25.097,
+   "hold": 0.155
+  },
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.58,
+   "y": 0.54167,
+   "t": 26.993,
+   "hold": 0.159
+  },
+  {
+   "type": "click",
+   "button": "left",
+   "x": 0.50875,
+   "y": 0.56167,
+   "t": 28.45,
+   "hold": 0.15
+  }
+ ]
+}

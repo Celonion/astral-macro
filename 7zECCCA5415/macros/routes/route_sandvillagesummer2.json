@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "window": "Roblox",
+ "size": [
+  800,
+  600
+ ],
+ "events": [
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 0.57
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 1.204,
+   "hold": 0.634
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "down",
+   "t": 1.594
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "up",
+   "t": 3.959,
+   "hold": 2.365
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 4.169
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 4.521,
+   "hold": 0.352
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "down",
+   "t": 4.697
+  },
+  {
+   "type": "key",
+   "vk": 68,
+   "name": "D",
+   "action": "up",
+   "t": 5.117,
+   "hold": 0.42
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 5.345
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 7.434,
+   "hold": 2.089
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 7.564
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 8.286,
+   "hold": 0.722
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 8.51
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 8.684,
+   "hold": 0.174
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 8.846
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 10.184,
+   "hold": 1.338
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "down",
+   "t": 10.785
+  },
+  {
+   "type": "key",
+   "vk": 65,
+   "name": "A",
+   "action": "up",
+   "t": 10.891,
+   "hold": 0.106
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "down",
+   "t": 11.149
+  },
+  {
+   "type": "key",
+   "vk": 83,
+   "name": "S",
+   "action": "up",
+   "t": 13.233,
+   "hold": 2.084
+  }
+ ]
+}
